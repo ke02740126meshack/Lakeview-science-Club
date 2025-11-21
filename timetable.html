@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lakeview Science Club — Weekly Timetable of Activities" />
+  <title>Timetable | Lakeview Science Club</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #e0f7fa;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    /* Header / Navigation */
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #006666;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .site-header .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    .main-nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+
+    .main-nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: all 0.3s;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.active {
+      background-color: aquamarine;
+      color: #006666;
+      transform: scale(1.05);
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: url('images/hero.jpg') no-repeat center;
+      background-size: contain;
+      padding: 80px 20px;
+    }
+
+    .hero-inner h1 {
+      font-size: 2.5rem;
+      color: #004d66;
+      margin-bottom: 15px;
+    }
+
+    .hero-inner p {
+      font-size: 1.1rem;
+      color: #004d66;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #004d66;
+      margin-bottom: 20px;
+    }
+
+    /* Timetable Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    caption {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #006666;
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #006666;
+    }
+
+    th {
+      background-color: #006666;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #b2dfdb;
+    }
+
+    /* Footer */
+    .site-footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #006666;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        padding: 60px 15px;
+      }
+
+      .hero-inner h1 {
+        font-size: 2rem;
+      }
+
+      table, th, td {
+        font-size: 0.9rem;
+      }
+
+      .main-nav ul {
+        flex-direction: row;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="logo">Lakeview<span class="dot"> </span>Science Club</div>
+    <nav class="main-nav">
+      <ul>
+        <a href="home.html">Home</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="timetable.html" class="active">Timetable</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Weekly Timetable</h1>
+        <p>Check out our science club activities for the week.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <h2>Club Activity Schedule</h2>
+      <table>
+        <caption>Weekly Activities</caption>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Activity</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday</td><td>Physics Experiments</td><td>3:00–5:00 PM</td></tr>
+          <tr><td>Tuesday</td><td>Coding & Robotics</td><td>4:00–6:00 PM</td></tr>
+          <tr><td>Wednesday</td><td>Group Research</td><td>3:00–5:00 PM</td></tr>
+          <tr><td>Friday</td><td>Science Talks</td><td>3:30–5:00 PM</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Lakeview Science Club | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

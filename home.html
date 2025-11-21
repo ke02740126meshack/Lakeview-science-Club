@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lakeview Science Club — Welcome page" />
+  <title>Home | Lakeview Science Club</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #e0f7fa;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 30px;
+      background-color: #006666;
+      color: white;
+    }
+
+    .site-header .logo {
+      font-size: 2.2rem;
+      font-weight: bold;
+    }
+
+    .main-nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+
+    .main-nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: all 0.9s;
+      font-size: 20px;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.active {
+      background-color: aquamarine;
+      color: #006666;
+      transform: scale(1.05);
+    }
+    .hero {
+       background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e')
+    center/cover no-repeat;
+  height: 32vh;
+      justify-content: center;
+      text-align: center;
+      padding: 149px 30px;
+    }
+
+    .hero-inner h1 {
+      font-size: 3rem;
+      color: #004d66;
+      margin-bottom: 40px;
+    }
+
+    .hero-inner p {
+      font-size: 1.3rem;
+      color: #004d66;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+        font-size: 25px;
+      background-color: #006666;
+      color: white;
+      padding: 12px 26px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 2s;
+    }
+
+    .btn:hover {
+      background-color: aquamarine;
+      color: #006666;
+    }
+    .site-footer {
+      text-align: center;
+      padding: 35px;
+      background-color: #006666;
+      color: white;
+     
+      padding: 62px 30px;
+    }
+
+   
+    @media (max-width: 768px) {
+      .hero {
+        padding: 60px 15px;
+      }
+
+      .hero-inner h1 {
+        font-size: 2rem;
+      }
+
+      .hero-inner p {
+        font-size: 1rem;
+      }
+
+      .main-nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="logo">Lakeview<span class="dot"> </span>Science Club</div>
+    <nav class="main-nav">
+      <ul>
+        <a href="home.html" class="active">Home</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Welcome to Lakeview Science Club</h1>
+        <p>Explore. Discover. Innovate — where students turn questions into breakthroughs!</p>
+        <a href="contact.html" class="btn">Join Us</a>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+<footer class="site-footer">
+    <p>&copy; <span id="year"></span> Lakeview Science Club | All Rights Reserved</p>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  
+  
+</body>
+</html>

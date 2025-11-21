@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet the teachers at Lakeview Science Club — Our skilled educators guide students through experiments and projects." />
+  <title>Teachers | Lakeview Science Club</title>
+
+  <style>
+    /* General Styles */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #e0f7fa;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    /* Header / Navigation */
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #006666;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .site-header .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    .main-nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+
+    .main-nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: all 0.3s;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.active {
+      background-color: aquamarine;
+      color: #006666;
+      transform: scale(1.05);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .container h1 {
+      text-align: center;
+      color: #004d66;
+      margin-bottom: 10px;
+    }
+
+    .container p {
+      text-align: center;
+      font-size: 1rem;
+      color: #004d66;
+      margin-bottom: 40px;
+    }
+
+    /* Teachers Grid */
+    .teachers-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .teachers-grid article {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 16px;
+      text-align: center;
+      max-width: 300px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .teachers-grid article:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    }
+
+    .teachers-grid img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 16px;
+      margin-bottom: 12px;
+      border: 2px solid #006666;
+    }
+
+    .teachers-grid h3 {
+      margin: 10px 0 5px;
+      color: #066666;
+    }
+
+    .teachers-grid p {
+      font-size: 0.95rem;
+      color: #004d66;
+    }
+
+    /* Footer */
+    .site-footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #006666;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .teachers-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header / Navigation (same as home.html) -->
+  <header class="site-header">
+    <div class="logo">Lakeview<span class="dot"> </span>Science Club</div>
+     <nav class="main-nav">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <a href="teachers.html" class="active">Teachers</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container teachers-page">
+    <h1>Meet Our Teachers</h1>
+    <p>Our dedicated educators guide students in experiments, projects, and scientific exploration.</p>
+
+    <div class="teachers-grid">
+      <article>
+        <img src="https://static.vecteezy.com/system/resources/previews/035/504/977/non_2x/ai-generated-a-smiling-teacher-in-a-classroom-setting-free-photo.jpg" alt="Science teacher explaining experiment">
+        <h3>Mr. Alfred Otieno</h3>
+        <p>Physics and Astronomy enthusiast with 10+ years of teaching experience.</p>
+      </article>
+
+      <article>
+        <img src="https://media.istockphoto.com/id/1328488607/photo/portrait-of-african-american-female-teacher-smiling-in-the-class-at-school.jpg?s=612x612&w=0&k=20&c=kMoZgE9e0BBZR2LTzwgAv2hS00CiLgBBTl2_IdimjcQ=" alt="Teacher conducting chemistry experiment">
+        <h3>Ms. Sharon Anyango</h3>
+        <p>Specializes in Chemistry and Environmental Science. Loves hands-on labs!</p>
+      </article>
+
+      <article>
+        <img src="https://www.shutterstock.com/image-photo/medium-portrait-young-african-american-600nw-2465904141.jpg" alt="Teacher working with students">
+        <h3>Mr. Isaac Mboya</h3>
+        <p>Robotics mentor who encourages creative problem-solving and teamwork.</p>
+      </article>
+        <article>
+        <img src="https://www.shutterstock.com/image-photo/crossed-arms-teacher-portrait-black-600nw-2499118575.jpg" alt="Teacher working with students">
+        <h3>Ms. Beatrice</h3>
+        <p>She has high experience in coding and she has over 34 students who have prospered.</p>
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Lakeview Science Club | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lakeview Science Club — Resources page" />
+  <title>Resources | Lakeview Science Club</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #e0f7fa;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    /* Header / Navigation */
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #006666;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .site-header .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    .main-nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+
+    .main-nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: all 0.3s;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.active {
+      background-color: aquamarine;
+      color: #006666;
+      transform: scale(1.05);
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: url('images/hero.jpg') no-repeat center;
+      background-size: contain;
+      padding: 80px 20px;
+    }
+
+    .hero-inner h1 {
+      font-size: 2.5rem;
+      color: #004d66;
+      margin-bottom: 15px;
+    }
+
+    .hero-inner p {
+      font-size: 1.1rem;
+      color: #004d66;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #004d66;
+      margin-bottom: 20px;
+    }
+
+    .resources-list {
+      list-style: disc inside;
+      font-size: 1.1rem;
+      padding-left: 0;
+    }
+
+    .resources-list li {
+      margin: 12px 0;
+    }
+
+    .resources-list a {
+      text-decoration: none;
+      color: #006666;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    .resources-list a:hover {
+      color: aquamarine;
+    }
+
+    /* Footer */
+    .site-footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #006666;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        padding: 60px 15px;
+      }
+
+      .hero-inner h1 {
+        font-size: 2rem;
+      }
+
+      .main-nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .resources-list {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="logo">Lakeview<span class="dot"> </span>Science Club</div>
+    <nav class="main-nav">
+      <ul>
+        <a href="home.html">Home</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="resources.html" class="active">Resources</a>
+        <a href="contact.html">Contact</a>
+        </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Club Resources</h1>
+        <p>Explore our shared science materials and project guides.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <h2>Available Resources</h2>
+      <ul class="resources-list">
+        <li><a href="#" target="_blank" rel="noopener">Physics Lab Manual (PDF)</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Coding for Beginners</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Robotics Project Ideas</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Chemistry Experiments Guide</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Astronomy Observation Notes</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Lakeview Science Club | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
